@@ -3,7 +3,20 @@
 <head>
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <title>Edward Lau</title>
+    <title>Edward Lau | Fraud Risk Data Scientist</title>
+    <meta name="description" content="Edward Lau is a FinTech data scientist with 4+ years of experience specializing in fraud risk, skilled in SQL, Python, rule development, and AI orchestration.">
+    <link rel="canonical" href="https://edwardzlau.github.io/">
+
+    <!-- Link previews (LinkedIn, Slack, iMessage, X) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://edwardzlau.github.io/">
+    <meta property="og:title" content="Edward Lau | Fraud Risk Data Scientist">
+    <meta property="og:description" content="FinTech data scientist with 4+ years of experience specializing in fraud risk.">
+    <meta property="og:image" content="https://edwardzlau.github.io/images/preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Edward Lau | Fraud Risk Data Scientist">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/png" href="images/favicon.png">
 
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
@@ -150,6 +163,11 @@
             }
         }
 
+        .experience-tab:focus-visible, #menu-toggle:focus-visible {
+            outline: 2px solid #4edea3;
+            outline-offset: 2px;
+        }
+
         ::-webkit-scrollbar { width: 6px; }
         ::-webkit-scrollbar-track { background: #0b1326; }
         ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 10px; }
@@ -160,17 +178,31 @@
 <body class="bg-background text-on-background selection:bg-primary selection:text-on-primary font-body-base">
     <div class="bg-mesh" id="particles-js"></div>
 
-    <header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 md:px-margin-desktop h-16 bg-background/80 backdrop-blur-md border-b border-outline-variant flex-row">
-        <div class="flex items-center gap-4">
-            <span class="text-headline-md font-bold tracking-tighter text-primary">Edward Lau</span>
-            <div class="hidden md:block h-6 w-px bg-outline-variant"></div>
-            <span class="hidden md:block text-label-caps text-on-surface-variant">Fraud Risk Data Scientist <span class="text-secondary ml-1">• Fremont, California</span></span>
+    <header class="fixed top-0 left-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-outline-variant">
+        <div class="w-full max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop h-16 flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <a href="#" class="text-headline-md font-bold tracking-tighter text-primary whitespace-nowrap hover:text-primary/80 transition-colors duration-200" aria-label="Edward Lau, back to top">Edward Lau</a>
+                <div class="hidden md:block h-6 w-px bg-outline-variant"></div>
+                <span class="hidden md:block text-label-caps text-on-surface-variant">Fraud Risk Data Scientist <span class="text-secondary ml-1">• Fremont, California</span></span>
+            </div>
+            <nav class="hidden lg:flex items-center gap-8">
+                <a class="text-[13px] text-on-surface-variant font-label-caps tracking-wider hover:text-primary transition-colors duration-200" href="#experience">WORK</a>
+                <a class="text-[13px] text-on-surface-variant font-label-caps tracking-wider hover:text-primary transition-colors duration-200" href="#stack">SKILLS</a>
+                <a class="text-[13px] text-on-surface-variant font-label-caps tracking-wider hover:text-primary transition-colors duration-200" href="#education">EDUCATION</a>
+                <a class="text-[13px] text-on-surface-variant font-label-caps tracking-wider hover:text-primary transition-colors duration-200" href="#certifications">CREDENTIALS</a>
+            </nav>
+            <button id="menu-toggle" type="button" class="lg:hidden w-11 h-11 -mr-2 flex items-center justify-center text-on-surface hover:text-primary transition-colors duration-200" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                    <path class="menu-icon-open" d="M4 7h16M4 12h16M4 17h16"/>
+                    <path class="menu-icon-close hidden" d="M6 6l12 12M18 6L6 18"/>
+                </svg>
+            </button>
         </div>
-        <nav class="hidden lg:flex items-center gap-8">
-            <a class="text-on-surface-variant font-label-caps hover:text-primary transition-colors duration-200" href="#experience">WORK</a>
-            <a class="text-on-surface-variant font-label-caps hover:text-primary transition-colors duration-200" href="#stack">SKILLS</a>
-            <a class="text-on-surface-variant font-label-caps hover:text-primary transition-colors duration-200" href="#education">EDUCATION</a>
-            <a class="text-on-surface-variant font-label-caps hover:text-primary transition-colors duration-200" href="#certifications">CREDENTIALS</a>
+        <nav id="mobile-menu" aria-label="Mobile" class="hidden lg:hidden absolute top-full left-0 w-full bg-background border-b border-outline-variant divide-y divide-outline-variant/30">
+            <a class="block px-margin-mobile md:px-margin-desktop py-4 text-[13px] text-on-surface-variant font-label-caps tracking-wider hover:text-primary hover:bg-surface-container transition-colors duration-200" href="#experience">WORK</a>
+            <a class="block px-margin-mobile md:px-margin-desktop py-4 text-[13px] text-on-surface-variant font-label-caps tracking-wider hover:text-primary hover:bg-surface-container transition-colors duration-200" href="#stack">SKILLS</a>
+            <a class="block px-margin-mobile md:px-margin-desktop py-4 text-[13px] text-on-surface-variant font-label-caps tracking-wider hover:text-primary hover:bg-surface-container transition-colors duration-200" href="#education">EDUCATION</a>
+            <a class="block px-margin-mobile md:px-margin-desktop py-4 text-[13px] text-on-surface-variant font-label-caps tracking-wider hover:text-primary hover:bg-surface-container transition-colors duration-200" href="#certifications">CREDENTIALS</a>
         </nav>
     </header>
 
@@ -184,12 +216,15 @@
                 <p class="text-body-base text-on-surface-variant max-w-xl leading-relaxed">
                     Skilled in SQL + Python, rule development, and AI orchestration. I protect revenue and customers by translating data into actionable strategies to neutralize emerging threats and mitigate financial losses.
                 </p>
-                <div class="flex gap-4 pt-4">
-                    <a href="#experience" class="bg-primary text-on-primary font-mono text-xs font-bold tracking-wider px-5 py-3 rounded-lg hover:bg-primary/90 transition-all">
+                <div class="grid grid-cols-3 gap-3 pt-4 max-w-[460px]">
+                    <a href="#experience" class="flex items-center justify-center h-12 px-2 whitespace-nowrap bg-primary text-on-primary font-mono text-xs font-bold tracking-wider rounded-lg hover:bg-primary/90 transition-all">
                         VIEW WORK
                     </a>
-                    <a href="https://linkedin.com/in/edwardalau/" target="_blank" class="border border-outline-variant text-on-surface font-mono text-xs font-bold tracking-wider px-5 py-3 rounded-lg hover:bg-surface-variant transition-all">
+                    <a href="https://linkedin.com/in/edwardalau/" target="_blank" class="flex items-center justify-center h-12 px-2 whitespace-nowrap border border-outline-variant text-on-surface font-mono text-xs font-bold tracking-wider rounded-lg hover:bg-surface-variant transition-all">
                         CONNECT
+                    </a>
+                    <a href="Edward_Lau_Resume.pdf" target="_blank" class="flex items-center justify-center h-12 px-2 whitespace-nowrap border border-outline-variant text-on-surface font-mono text-xs font-bold tracking-wider rounded-lg hover:bg-surface-variant transition-all">
+                        RESUME
                     </a>
                 </div>
             </div>
@@ -284,7 +319,7 @@
                         </div>
                         <div class="grid grid-cols-[24px_1fr] gap-2.5">
                             <div class="text-on-surface-variant/20 text-right pr-2 border-r border-outline-variant/10 select-none">19</div>
-                            <div class="whitespace-pre">print(<span class="text-[#7bd0ff]">"DataFrame Info:"</span>, df.info())</div>
+                            <div class="whitespace-pre">df.info()</div>
                         </div>
                         <div class="grid grid-cols-[24px_1fr] gap-2.5">
                             <div class="text-on-surface-variant/20 text-right pr-2 border-r border-outline-variant/10 select-none">20</div>
@@ -311,9 +346,9 @@
             </div>
             
             <div class="flex flex-col md:flex-row gap-8 items-stretch">
-                <div class="w-full md:w-1/3 flex flex-col space-y-4">
+                <div class="w-full md:w-1/3 flex flex-col space-y-4" role="tablist" aria-label="Work experience" aria-orientation="vertical">
                     
-                    <div aria-selected="true" class="experience-tab flex items-center p-4 rounded-xl cursor-pointer transition-all duration-300 bg-surface-container border border-primary/40 text-on-background" data-target="role-socure" data-color="primary" role="button" tabindex="0">
+                    <div aria-selected="true" class="experience-tab flex items-center p-4 rounded-xl cursor-pointer transition-all duration-300 bg-surface-container border border-primary/40 text-on-background" data-target="role-socure" data-color="primary" id="tab-socure" role="tab" aria-controls="role-socure" tabindex="0">
                         <div class="flex-shrink-0 w-14 h-14 rounded-xl overflow-hidden mr-4 flex items-center justify-center">
                             <img alt="Socure" class="max-w-full max-h-full object-contain" src="images/socure.png">
                         </div>
@@ -323,7 +358,7 @@
                         </div>
                     </div>
 
-                    <div aria-selected="false" class="experience-tab flex items-center p-4 rounded-xl cursor-pointer transition-all duration-300 bg-surface-container border border-outline-variant/30 text-on-surface-variant hover:border-primary/40" data-target="role-bill" data-color="primary" role="button" tabindex="0">
+                    <div aria-selected="false" class="experience-tab flex items-center p-4 rounded-xl cursor-pointer transition-all duration-300 bg-surface-container border border-outline-variant/30 text-on-surface-variant hover:border-primary/40" data-target="role-bill" data-color="primary" id="tab-bill" role="tab" aria-controls="role-bill" tabindex="0">
                         <div class="flex-shrink-0 w-14 h-14 rounded-xl overflow-hidden mr-4 flex items-center justify-center">
                             <img alt="BILL" class="max-w-full max-h-full object-contain" src="images/profile-bill.png">
                         </div>
@@ -333,7 +368,7 @@
                         </div>
                     </div>
                     
-                    <div aria-selected="false" class="experience-tab flex items-center p-4 rounded-xl cursor-pointer transition-all duration-300 bg-surface-container border border-outline-variant/30 text-on-surface-variant hover:border-primary/40" data-target="role-sezzle" data-color="primary" role="button" tabindex="0">
+                    <div aria-selected="false" class="experience-tab flex items-center p-4 rounded-xl cursor-pointer transition-all duration-300 bg-surface-container border border-outline-variant/30 text-on-surface-variant hover:border-primary/40" data-target="role-sezzle" data-color="primary" id="tab-sezzle" role="tab" aria-controls="role-sezzle" tabindex="0">
                         <div class="flex-shrink-0 w-14 h-14 rounded-xl overflow-hidden mr-4 flex items-center justify-center">
                             <img alt="Sezzle" class="max-w-full max-h-full object-contain" src="images/logo-sezzle.png">
                         </div>
@@ -343,7 +378,7 @@
                         </div>
                     </div>
                     
-                    <div aria-selected="false" class="experience-tab flex items-center p-4 rounded-xl cursor-pointer transition-all duration-300 bg-surface-container border border-outline-variant/30 text-on-surface-variant hover:border-secondary/40" data-target="role-braathe" data-color="secondary" role="button" tabindex="0">
+                    <div aria-selected="false" class="experience-tab flex items-center p-4 rounded-xl cursor-pointer transition-all duration-300 bg-surface-container border border-outline-variant/30 text-on-surface-variant hover:border-secondary/40" data-target="role-braathe" data-color="secondary" id="tab-braathe" role="tab" aria-controls="role-braathe" tabindex="0">
                         <div class="flex-shrink-0 w-14 h-14 rounded-xl overflow-hidden mr-4 flex items-center justify-center">
                             <img alt="Braathe" class="max-w-full max-h-full object-contain" src="images/profile-braathe.jpeg">
                         </div>
@@ -357,7 +392,7 @@
                 <div class="w-full md:w-2/3 bg-surface-container border border-outline-variant p-lg rounded relative overflow-hidden flex flex-col justify-between">
                     <div class="w-full">
 
-                        <div class="role-content space-y-6 transition-all duration-300 block opacity-100" id="role-socure">
+                        <div class="role-content space-y-6 transition-all duration-300 block opacity-100" id="role-socure" role="tabpanel" aria-labelledby="tab-socure">
                             <div class="flex flex-col sm:flex-row sm:items-baseline justify-between border-b border-outline-variant/30 pb-3 gap-2">
                                 <div>
                                     <h3 class="text-headline-md text-primary font-bold">Socure</h3>
@@ -369,12 +404,12 @@
                             <div class="space-y-4">
                                 <h4 class="text-white text-[18px] font-bold tracking-tight">Data Scientist II</h4>
                                 <ul class="list-none space-y-3.5 text-body-sm text-on-surface-variant pl-0">
-                                    <li class="relative pl-6"><span class="absolute left-0 text-primary font-mono font-bold">//</span></li>
+                                    <li class="relative pl-6"><span class="absolute left-0 text-primary font-mono font-bold">//</span>Support go-to-market (GTM) to show prospective and existing customers the value of Socure's products through proofs of concept, backtests, and custom analyses before and after the sale.</li>
                                 </ul>
                             </div>
                         </div>
 
-                        <div class="role-content space-y-6 transition-all duration-300 hidden opacity-0" id="role-bill">
+                        <div class="role-content space-y-6 transition-all duration-300 hidden opacity-0" id="role-bill" role="tabpanel" aria-labelledby="tab-bill">
                             <div class="flex flex-col sm:flex-row sm:items-baseline justify-between border-b border-outline-variant/30 pb-3 gap-2">
                                 <div>
                                     <h3 class="text-headline-md text-secondary font-bold">BILL</h3>
@@ -390,13 +425,13 @@
                                     <li class="relative pl-6"><span class="absolute left-0 text-primary font-mono font-bold">//</span>Unlocked <span class="text-secondary font-bold">$45,000+</span> in annualized revenue (<span class="text-secondary font-bold">9% lift</span>) by tuning risk controls and back testing threshold optimizations with Optuna to simultaneously maximize approval rates and fraud capture.</li>
                                     <li class="relative pl-6"><span class="absolute left-0 text-primary font-mono font-bold">//</span>Reduced AUP ticket volume by <span class="text-secondary font-bold">30%+</span> and average handling time by <span class="text-secondary font-bold">50%+</span> by building an automated compliance triage system using Jira AI agents and n8n to make decisions, auto-close permitted tickets, and route violations.</li>
                                     <li class="relative pl-6"><span class="absolute left-0 text-primary font-mono font-bold">//</span>Safeguarded model and strategy performance during a service migration by leading data validation and statistical checks to greenlight successive production traffic ramp-ups.</li>
-                                    <li class="relative pl-6"><span class="absolute left-0 text-primary font-mono font-bold">//</span>Informed proactive strategy shifts by developing an <span class="text-secondary font-bold">n8n and LLM</span>-powered intelligence pipeline that synthesizes emerging threats into executive briefings and recommends actionable mitigations.</li>
+                                    <li class="relative pl-6"><span class="absolute left-0 text-primary font-mono font-bold">//</span>Kept team members informed of emerging fraud trends by developing an <span class="text-secondary font-bold">n8n and LLM</span> agentic workflow that scrapes and parses web fraud intelligence into a weekly newsletter with actionable mitigations.</li>
                                     <li class="relative pl-6"><span class="absolute left-0 text-primary font-mono font-bold">//</span>Supported the development of an internal risk decision engine by collaborating with Product and Engineering to migrate analytics logic into a real-time Databricks Feature Store.</li>
                                 </ul>
                             </div>
                         </div>
 
-                        <div class="role-content space-y-6 transition-all duration-300 hidden opacity-0" id="role-sezzle">
+                        <div class="role-content space-y-6 transition-all duration-300 hidden opacity-0" id="role-sezzle" role="tabpanel" aria-labelledby="tab-sezzle">
                             <div class="flex flex-col sm:flex-row sm:items-baseline justify-between border-b border-outline-variant/30 pb-3 gap-2">
                                 <div>
                                     <h3 class="text-headline-md text-primary font-bold">Sezzle</h3>
@@ -416,7 +451,7 @@
                                         <li class="relative pl-6"><span class="absolute left-0 text-primary font-mono font-bold">//</span>Reduced fraud detection time by <span class="text-secondary font-bold">90%+</span> and monthly losses by <span class="text-secondary font-bold">20%+</span> by replacing reactive reporting with 10+ real-time SQL/dbt alerts that freeze high-risk accounts and instantly flag transaction anomalies.</li>
                                         <li class="relative pl-6"><span class="absolute left-0 text-primary font-mono font-bold">//</span>Accelerated fraud investigation cycles by <span class="text-secondary font-bold">2 hours</span> per case by developing interactive Python scripts that automate SQL data retrieval and generate data visualizations of aggregated user trends.</li>
                                         <li class="relative pl-6"><span class="absolute left-0 text-primary font-mono font-bold">//</span>Delivered <span class="text-secondary font-bold">$30,000+</span> in annualized savings and optimized vendor infrastructure by evaluating external fraud prevention services to recommend top-performing tools and decommission low-value features.</li>
-                                        <li class="relative pl-6"><span class="absolute left-0 text-primary font-mono font-bold">//</span>Increased fraud capture rate by implementing <span class="text-secondary font-bold">4+</span> production rules to mitigate emerging risk typologies.</li>
+                                        <li class="relative pl-6"><span class="absolute left-0 text-primary font-mono font-bold">//</span>Designed and deployed <span class="text-secondary font-bold">4+</span> production rules by identifying patterns and back testing each rule before launch to mitigate emerging risk typologies.</li>
                                     </ul>
                                 </div>
                                 <div class="relative">
@@ -426,7 +461,7 @@
                                         <span class="text-secondary font-mono text-[11px] uppercase tracking-wider">Oct 2023 — Oct 2024</span>
                                     </div>
                                     <ul class="list-none space-y-2 mt-2 text-body-sm text-on-surface-variant pl-0">
-                                        <li class="relative pl-6"><span class="absolute left-0 text-secondary font-mono font-bold">//</span>Provided crucial data necessary for <span class="text-secondary font-bold">13</span> risk mitigation methods by documenting and presenting data of confirmed fraud (account takeover, stolen cards, card compromise, first-party) from investigations.</li>
+                                        <li class="relative pl-6"><span class="absolute left-0 text-secondary font-mono font-bold">//</span>Provided data necessary for developing <span class="text-secondary font-bold">13</span> fraud rules by documenting and presenting confirmed fraud cases (account takeover, stolen cards, card compromise, first-party) from investigations to data scientists.</li>
                                         <li class="relative pl-6"><span class="absolute left-0 text-secondary font-mono font-bold">//</span>Classified <span class="text-secondary font-bold">20,000+</span> users by evaluating credit and fraud risks, providing training data for machine learning models.</li>
                                         <li class="relative pl-6"><span class="absolute left-0 text-secondary font-mono font-bold">//</span>Reduced financial losses by <span class="text-secondary font-bold">$26,000+</span> by winning customer disputes and avoiding chargeback fees.</li>
                                         <li class="relative pl-6"><span class="absolute left-0 text-secondary font-mono font-bold">//</span>Lowered average fraud inquiry resolution time by <span class="text-secondary font-bold">15%+</span> by interviewing, training, and mentoring 7 new hires.</li>
@@ -447,7 +482,7 @@
                             </div>
                         </div>
 
-                        <div class="role-content space-y-6 transition-all duration-300 hidden opacity-0" id="role-braathe">
+                        <div class="role-content space-y-6 transition-all duration-300 hidden opacity-0" id="role-braathe" role="tabpanel" aria-labelledby="tab-braathe">
                             <div class="flex flex-col sm:flex-row sm:items-baseline justify-between border-b border-outline-variant/30 pb-3 gap-2">
                                 <div>
                                     <h3 class="text-headline-md text-secondary font-bold">Braathe Enterprises</h3>
@@ -643,17 +678,47 @@
     </main>
 
     <footer class="w-full bg-surface-container-lowest border-t border-outline-variant mt-2xl">
-        <div class="w-full h-16 px-6 md:px-margin-desktop flex items-center justify-end">
-            <nav class="flex items-center gap-8">
-                <a class="text-on-surface-variant font-label-caps hover:text-secondary transition-colors duration-200" href="https://linkedin.com/in/edwardalau/" target="_blank">LINKEDIN</a>
-                <a class="text-on-surface-variant font-label-caps hover:text-secondary transition-colors duration-200" href="https://public.tableau.com/app/profile/elau" target="_blank">TABLEAU</a>
-                <a class="text-on-surface-variant font-label-caps hover:text-secondary transition-colors duration-200" href="Edward_Lau_Resume.pdf" target="_blank">RESUME</a>
+        <div class="w-full max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop h-16 flex items-center justify-end">
+            <nav aria-label="Footer" class="flex items-center gap-8">
+                <a class="py-2 text-[13px] text-on-surface-variant font-label-caps tracking-wider hover:text-secondary transition-colors duration-200" href="https://linkedin.com/in/edwardalau/" target="_blank">LINKEDIN</a>
+                <a class="py-2 text-[13px] text-on-surface-variant font-label-caps tracking-wider hover:text-secondary transition-colors duration-200" href="Edward_Lau_Resume.pdf" target="_blank">RESUME</a>
             </nav>
         </div>
     </footer>
 
     <script>
-        document.querySelectorAll('.experience-tab').forEach(tab => {
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        function setMenu(open) {
+            mobileMenu.classList.toggle('hidden', !open);
+            menuToggle.setAttribute('aria-expanded', String(open));
+            menuToggle.querySelector('.menu-icon-open').classList.toggle('hidden', open);
+            menuToggle.querySelector('.menu-icon-close').classList.toggle('hidden', !open);
+        }
+
+        menuToggle.addEventListener('click', () => setMenu(mobileMenu.classList.contains('hidden')));
+        mobileMenu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+                setMenu(false);
+                menuToggle.focus();
+            }
+        });
+
+        const experienceTabs = [...document.querySelectorAll('.experience-tab')];
+        experienceTabs.forEach((tab, i) => {
+            // Enter/Space opens a role; Up/Down moves between roles
+            tab.addEventListener('keydown', e => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    tab.click();
+                } else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+                    e.preventDefault();
+                    const step = e.key === 'ArrowDown' ? 1 : -1;
+                    experienceTabs[(i + step + experienceTabs.length) % experienceTabs.length].focus();
+                }
+            });
             tab.addEventListener('click', () => {
                 document.querySelectorAll('.experience-tab').forEach(t => {
                     t.setAttribute('aria-selected', 'false');
